@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1030186244701",
+    "project_id": "smart-task-manager-c33bf",
+    "storage_bucket": "smart-task-manager-c33bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030186244701:android:58fcf94e52c571cc284bb4",
+        "android_client_info": {
+          "package_name": "com.aistudio.smarttaskmanager.vhyzqc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDedIF4c6lHpNxTxHPQ85-vtajmtMKqawk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

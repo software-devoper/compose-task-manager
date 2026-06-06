@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center white checklist icon scaled cleanly within the safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,26 C25,26 21,30 21,35 L21,73 C21,78 25,82 30,82 L78,82 C83,82 87,78 87,73 L87,35 C87,30 83,26 78,26 Z M46,68 L32,54 L38,48 L46,56 L70,32 L76,38 Z" />
+</vector>

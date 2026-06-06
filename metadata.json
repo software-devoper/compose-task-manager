@@ -1,0 +1,6 @@
+{
+  "name": "Smart Task Manager",
+  "description": "A professional task management application with Firebase integration, reminders, and Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
