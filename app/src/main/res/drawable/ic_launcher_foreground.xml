@@ -1,11 +1,121 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Center white checklist icon scaled cleanly within the safe zone -->
+
+    <!-- 1. Glowing outer ring representing the clock face (semi-transparent) -->
+    <path
+        android:strokeColor="#50FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 54,18 A 36,36 0 1,1 53.9,18 Z" />
+
+    <!-- 2. Clock tick markers (Top, Right, Bottom, Left) -->
+    <!-- Top Tick -->
+    <path
+        android:strokeColor="#B0FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54,20 L 54,24" />
+    <!-- Bottom Tick -->
+    <path
+        android:strokeColor="#B0FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54,84 L 54,88" />
+    <!-- Left Tick -->
+    <path
+        android:strokeColor="#B0FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 20,54 L 24,54" />
+    <!-- Right Tick -->
+    <path
+        android:strokeColor="#B0FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 84,54 L 88,54" />
+
+    <!-- 3. Magic Clockface sparkle points (Vector diamonds) -->
+    <!-- Sparkle Top-Left -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M 26 29 L 27 31 L 29 32 L 27 33 L 26 35 L 25 33 L 23 32 L 25 31 Z" />
+    <!-- Sparkle Bottom-Right -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M 80 67 L 81 68.5 L 82.5 69 L 81 69.5 L 80 71 L 79 69.5 L 77.5 69 L 79 68.5 Z" />
+
+    <!-- 4. Glossy center card (White paper checklist) with rounded corners & shadow outline -->
+    <!-- Subtle center card backing shadow for depth -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M 40 36 L 68 36 A 6 6 0 0 1 74 42 L 74 70 A 6 6 0 0 1 68 76 L 40 76 A 6 6 0 0 1 34 70 L 34 42 A 6 6 0 0 1 40 36 Z" />
+    <!-- Main white card -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M30,26 C25,26 21,30 21,35 L21,73 C21,78 25,82 30,82 L78,82 C83,82 87,78 87,73 L87,35 C87,30 83,26 78,26 Z M46,68 L32,54 L38,48 L46,56 L70,32 L76,38 Z" />
+        android:pathData="M 40 34 L 68 34 A 6 6 0 0 1 74 40 L 74 68 A 6 6 0 0 1 68 74 L 40 74 A 6 6 0 0 1 34 68 L 34 40 A 6 6 0 0 1 40 34 Z" />
+
+    <!-- 5. Card Content: Checklist 3 items -->
+    <!-- Item 1 Checkmark -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 40,44 L 42,46 L 46,41" />
+    <!-- Item 1 Text Line -->
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 50,43 L 68,43" />
+
+    <!-- Item 2 Checkmark -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 40,54 L 42,56 L 46,51" />
+    <!-- Item 2 Text Line -->
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 50,53 L 65,53" />
+
+    <!-- Item 3 Checkmark -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 40,64 L 42,66 L 46,61" />
+    <!-- Item 3 Text Line -->
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 50,63 L 61,63" />
+
+    <!-- 6. 3D Peach-Orange Glossy Sphere on the top right rim (Linear Gradient) -->
+    <path
+        android:pathData="M 78,22 A 8,8 0 1,1 77.9,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="71"
+                android:startY="23"
+                android:endX="85"
+                android:endY="37">
+                <item android:color="#FFA07A" android:offset="0" />
+                <item android:color="#FF4500" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
 </vector>
+
